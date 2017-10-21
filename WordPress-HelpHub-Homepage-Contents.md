@@ -1,6 +1,7 @@
 # What is WordPress?
 - Overview
   - [Features](https://wp-helphub.com/installation/wordpress-features/)
+  - [New To WordPress - Where to Start](https://wp-helphub.com/getting-started/new-to-wordpress-where-to-start/)
 - Recent Changes
 - Supported OS, Browsers, etc.
 - Versions
@@ -9,7 +10,7 @@
 
 # Installing WordPress
 - [Before Installing](https://wp-helphub.com/getting-started/before-you-install/)
-  - Choose WordPress Hosting
+  - [Choose WordPress Hosting](https://wp-helphub.com/getting-started/hosting-wordpress/)
     - Standard cPanel Hosting
     - VPS Hosting
     - Managed WordPress Hosting
@@ -24,25 +25,39 @@
   - [Create a Multisite Network](https://wp-helphub.com/installation/create-a-network/)
   - [After Create a Multisite](https://wp-helphub.com/advanced-topics/multisite-network-administration/)
 - [Installing WordPress in Your Language](https://wp-helphub.com/advanced-topics/installing-wordpress-in-your-language/)
-- [Updating WordPress](https://wp-helphub.com/getting-started/updating-wordpress/)
+- Updating
+  - [Configuring Automatic Background Updates](https://wp-helphub.com/installation/configuring-automatic-background-updates/)
+  - [Updating WordPress](https://wp-helphub.com/getting-started/updating-wordpress/)
   - [Extended Instructions](https://wp-helphub.com/uncategorized/upgrading-wordpress-extended-instructions-2/)
 - Other Topics
+  - [Editing wp-config.php](https://wp-helphub.com/uncategorized/editing-wp-config-php/)
   - [Nginx](https://wp-helphub.com/uncategorized/nginx/)
   - [htaccess](https://wp-helphub.com/advanced-topics/htaccess/)
   - [Test Driving](https://wp-helphub.com/advanced-topics/test-driving-wordpress/)
+  - [Running a Development Copy of WordPress](https://wp-helphub.com/wordpress-development/running-a-development-copy-of-wordpress/)
+- [FAQ Installation](https://wp-helphub.com/advanced-topics/debugging-in-wordpress/)
+
 # Basic Usage
 - [Overview - First steps with WordPress](https://wp-helphub.com/getting-started/first-steps-with-wordpress-2/)
+- [Introduction to Blogging](https://wp-helphub.com/getting-started/introduction-to-blogging/)
 - Posts
-  - [Writing a new post](https://wp-helphub.com/getting-started/posts-screen/)
+  - [Posts Screen](https://wp-helphub.com/getting-started/posts-screen/)
+  - [Writing a new post](https://wp-helphub.com/getting-started/writing-posts/)
+  - [Excerpt](https://wp-helphub.com/design-and-layout/excerpt/)
   - [Post Status](https://wp-helphub.com/advanced-topics/post-status/)
   - [Content Visibility](https://wp-helphub.com/getting-started/content-visibility/)
   - [Post Format](https://wp-helphub.com/getting-started/post-formats/)
   - [Sticky Posts](https://wp-helphub.com/advanced-topics/sticky-posts/)
+  - [Writing Code in Posts](https://wp-helphub.com/design-and-layout/writing-code-in-your-posts/)
 - [Pages](https://wp-helphub.com/getting-started/pages/)
+  - [Pages Screen](https://wp-helphub.com/getting-started/pages-screen/)
   - [Writing a new page](https://wp-helphub.com/getting-started/pages-add-new-screen/)
+- [Using Images](https://wp-helphub.com/design-and-layout/using-images/)
 - [Using Media Library](https://wp-helphub.com/getting-started/media-library-screen/)
 - [Using Gallery](https://wp-helphub.com/wordpress-lessons/the-wordpress-gallery/) (It should be merged with [this](https://wp-helphub.com/advanced-topics/gallery-shortcode/))
 - [Inserting Images into Posts and Pages](https://wp-helphub.com/design-and-layout/inserting-images-into-posts-and-pages/)
+- [Video Shortcode](http://wp-helphub.com/2016/06/27/video-shortcode/)
+- [Audio Shortcode](https://wp-helphub.com/advanced-topics/audio-shortcode/)
 - [Embeds](https://wp-helphub.com/advanced-topics/embeds/)
 - [Comments](https://wp-helphub.com/getting-started/comments-in-wordpress/)
 - [Update Profile](https://wp-helphub.com/getting-started/users-your-profile-screen/)
@@ -56,9 +71,10 @@
 - [Administration Screens](https://wp-helphub.com/getting-started/administration-screens/)
   - [Dashboard](https://wp-helphub.com/getting-started/dashboard-screen/)
   - [Settings - General](https://wp-helphub.com/getting-started/settings-general-screen/)
-- Manage Settings
-- Reading
-- [Manage Menus](https://wp-helphub.com/getting-started/appearance-menus-screen/)
+  - [Settings - Reading](https://wp-helphub.com/getting-started/settings-readings-screen/)
+- [Creating a Favicon](https://wp-helphub.com/design-and-layout/creating-a-favicon/)
+- [Creating a Static Front Page](https://wp-helphub.com/getting-started/creating-a-static-front-page/)
+- [Manage Menus](https://wp-helphub.com/getting-started/appearance-menus-screen/) (It should be merged with [this](https://wp-helphub.com/getting-started/menu-user-guide/)
 - [Manage Permalink](https://wp-helphub.com/getting-started/settings-permalinks-screen/) (huge update in WordPress 4.9)
 - [Using Permalinks](https://wp-helphub.com/getting-started/using-permalinks/)
 - [Formatting Date and Time](https://wp-helphub.com/design-and-layout/formatting-date-and-time/)
@@ -66,11 +82,12 @@
 - [Roles and Capabilities](https://wp-helphub.com/getting-started/roles-and-capabilities/)
 - [Resetting Password](https://wp-helphub.com/getting-started/resetting-your-password/)
 - [Using Gravatar](https://wp-helphub.com/wordpress-lessons/how-to-use-gravatars/)
-- Themes
+- [Themes](https://wp-helphub.com/getting-started/using-themes/)
   - Installing a new theme
   - Deactivate an existing theme
   - Delete a theme
 - [Plugins](https://wp-helphub.com/plugins/plugins/)
+  - [Managing Plugins](https://wp-helphub.com/plugins/managing-plugins/)
   - Installing a new plugin
   - Deactivate an existing plugin
   - Delete a plugin
@@ -90,19 +107,22 @@
 - [Moving WordPress](https://wp-helphub.com/getting-started/moving-wordpress/)
 - [Giving WordPress its own directory](https://wp-helphub.com/getting-started/giving-wordpress-its-own-directory/)
 - [Changing the Site URL](https://wp-helphub.com/advanced-topics/changing-the-site-url/)
-- Other Topics
-  - [Cookies](https://wp-helphub.com/wordpress-development/wordpress-cookies/)(It should be merged with [this](https://wp-helphub.com/uncategorized/cookies/))
-  - [Multilingual Pages](https://wp-helphub.com/advanced-topics/multilingual-wordpress/)
-  - [Update Services](https://wp-helphub.com/getting-started/update-services/)
 - Optimization
   - [Performance Optimization](https://wp-helphub.com/plugins/optimization/)
   - [Caching](https://wp-helphub.com/plugins/caching/)
   - [Search Engine Optimization](http://wp-helphub.com/2016/07/17/search-engine-optimization-for-wordpress/)
 - Tools
+  - [Using FTP Clients](http://wp-helphub.com/2016/03/02/ftp-clients/)
   - [Using FileZilla](https://wp-helphub.com/getting-started/using-filezilla/)(It should be merged with [this](https://wp-helphub.com/getting-started/uploading-wordpress-to-a-remote-host/)
   - [Using cPanel](https://wp-helphub.com/getting-started/using-cpanel/)
   - [Using phpMyAdmin](https://wp-helphub.com/getting-started/phpmyadmin/)
   - [Using Your Browser to Diagnose JavaScript Errors](https://wp-helphub.com/advanced-topics/using-your-browser-to-diagnose-javascript-errors/)
+- Other Topics
+  - [Cookies](https://wp-helphub.com/wordpress-development/wordpress-cookies/)(It should be merged with [this](https://wp-helphub.com/uncategorized/cookies/))
+  - [Multilingual Pages](https://wp-helphub.com/advanced-topics/multilingual-wordpress/)
+  - [Update Services](https://wp-helphub.com/getting-started/update-services/)
+  - [Must Use Plugins](https://wp-helphub.com/plugins/must-use-plugins/)
+
 
 # Security
   - [Hardening WordPress](http://wp-helphub.com/2016/03/12/hardening-wordpress/)
@@ -131,4 +151,5 @@
 - Forum Support
 - [Common WordPress Erros](https://wp-helphub.com/troubleshooting/common-wordpress-errors/)
 - [Login Troubles](https://wp-helphub.com/troubleshooting/login-trouble/)
+- [Debugging WordPress](https://wp-helphub.com/advanced-topics/debugging-in-wordpress/)
 - [FAQ Troubleshooting](https://wp-helphub.com/troubleshooting/faq-troubleshooting/)
