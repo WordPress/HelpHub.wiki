@@ -127,7 +127,9 @@
 - Deactivate an existing plugin
 - Delete a plugin
 ## Widgets
-- [Widgets](https://wp-helphub.com/how-to/wordpress-widgets/) (It should be merged with [this](https://wp-helphub.com/getting-started/appearance-widgets-screen/))
+- [Widgets](https://wp-helphub.com/how-to/wordpress-widgets/)
+  - It should be merged with [this](https://wp-helphub.com/getting-started/appearance-widgets-screen/).
+  - These two articles are too long. Each section in them should be dependent as each page (for example, Managing Widget, Widget Type, etc)
 ## FAQ Administration
 - [FAQ Administration](https://wp-helphub.com/getting-started/faq-working-with-wordpress/)
 
@@ -187,7 +189,7 @@
 
 # Troubleshooting & Support
 ## Troubleshooting
-- [Common WordPress Erros](https://wp-helphub.com/troubleshooting/common-wordpress-errors/)
+- [Common WordPress Errors](https://wp-helphub.com/troubleshooting/common-wordpress-errors/)
 - [Login Troubles](https://wp-helphub.com/troubleshooting/login-trouble/)
 - [Debugging WordPress](https://wp-helphub.com/advanced-topics/debugging-in-wordpress/)
 - [FAQ Troubleshooting](https://wp-helphub.com/troubleshooting/faq-troubleshooting/)
