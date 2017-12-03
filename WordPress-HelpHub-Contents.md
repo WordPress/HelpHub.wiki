@@ -103,11 +103,6 @@
 - Settings - Discussion
 - Settings - Media
 - [Settings - Permalinks](https://wp-helphub.com/getting-started/settings-permalinks-screen/) (huge update in WordPress 4.9)
-## Appearance
-- Customizer
-- [Creating a Favicon](https://wp-helphub.com/design-and-layout/creating-a-favicon/)
-- [Creating a Static Front Page](https://wp-helphub.com/getting-started/creating-a-static-front-page/)
-- [Manage Menus](https://wp-helphub.com/getting-started/appearance-menus-screen/) (It should be merged with [this](https://wp-helphub.com/getting-started/menu-user-guide/))
 ## Settings
 - [Using Permalinks](https://wp-helphub.com/getting-started/using-permalinks/)
 - [Formatting Date and Time](https://wp-helphub.com/design-and-layout/formatting-date-and-time/)
@@ -115,6 +110,15 @@
 - [Roles and Capabilities](https://wp-helphub.com/getting-started/roles-and-capabilities/)
 - [Resetting Password](https://wp-helphub.com/getting-started/resetting-your-password/)
 - [Using Gravatar](https://wp-helphub.com/wordpress-lessons/how-to-use-gravatars/)
+## FAQ Administration
+- [FAQ Administration](https://wp-helphub.com/getting-started/faq-working-with-wordpress/)
+
+# Customizing
+## Appearance
+- Customizer
+- [Creating a Favicon](https://wp-helphub.com/design-and-layout/creating-a-favicon/)
+- [Creating a Static Front Page](https://wp-helphub.com/getting-started/creating-a-static-front-page/)
+- [Manage Menus](https://wp-helphub.com/getting-started/appearance-menus-screen/) (It should be merged with [this](https://wp-helphub.com/getting-started/menu-user-guide/))
 ## Themes
 - [Themes](https://wp-helphub.com/getting-started/using-themes/)
 - Installing a new theme
@@ -130,10 +134,8 @@
 - [Widgets](https://wp-helphub.com/how-to/wordpress-widgets/)
   - It should be merged with [this](https://wp-helphub.com/getting-started/appearance-widgets-screen/).
   - These two articles are too long. Each section in them should be dependent as each page (for example, Managing Widget, Widget Type, etc)
-## FAQ Administration
-- [FAQ Administration](https://wp-helphub.com/getting-started/faq-working-with-wordpress/)
 
-# Maintenances
+# Maintenance
 ## Backup
 - [WordPress Backup](https://wp-helphub.com/getting-started/wordpress-backups/)
 - [Backing up databases](https://wp-helphub.com/getting-started/backing-up-your-database/)
