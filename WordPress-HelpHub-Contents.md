@@ -1,11 +1,11 @@
 >
 > Note:
 > 
-> This is HelpHub Contents Page.
+> This is HelpHub Contents Page (Draft).
 >
-> All migrated HelpHub pages were linked to the title, though still some modifications are required or simply missing and needs further migration or new writing.
+> Each migrated HelpHub page was linked to the title. Still contents need some modification or simply missing.
 > 
-> HelpHub Homepage should list up Section title(H1, H2).
+> HelpHub Homepage (=top page) will list H1 and H2 tiles only
 
 # What is WordPress?
 ##  Overview
@@ -37,7 +37,7 @@
   - in cPanel Hosting
   - in VPS/Dedicated Server via terminal (w/o control panel)
 ## Installing Multiple WordPress
-- [overview](https://wp-helphub.com/getting-started/installing-multiple-blogs/)
+- [Overview](https://wp-helphub.com/getting-started/installing-multiple-blogs/)
 - [Before Create a Multisite Network](https://wp-helphub.com/advanced-topics/before-you-create-a-network/)
 - [Create a Multisite Network](https://wp-helphub.com/installation/create-a-network/)
 - [After Create a Multisite](https://wp-helphub.com/advanced-topics/multisite-network-administration/)
