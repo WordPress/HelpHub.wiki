@@ -1,2 +1,3 @@
 # HelpHub wiki
-- [WordPress HelpHub Contents](https://github.com/Kenshino/HelpHub/wiki/WordPress-HelpHub-Contents)
+- [Homepage Contents (= Top Page, Front Page)](https://github.com/Kenshino/HelpHub/wiki/HelpHub-Homepage-Contents)
+- [All Contents](https://github.com/Kenshino/HelpHub/wiki/All-Contents)
