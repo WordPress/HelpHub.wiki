@@ -9,33 +9,32 @@
 
 # What is WordPress?
 ##  Overview
+- [Overview of WordPress](https://wp-helphub.com/getting-started/overview-of-wordpress/)
 - [Features](https://wp-helphub.com/installation/wordpress-features/)
 - [New To WordPress - Where to Start](https://wp-helphub.com/getting-started/new-to-wordpress-where-to-start/)
-- Recent Changes
+- [History](https://wp-helphub.com/getting-started/history/)
 ## Supported OS, RDB, Browsers, etc.
-- Supported OS, RDB, Browsers, etc.
+- [Requirements](https://wp-helphub.com/getting-started/requirements/)
 ## Versions
-- Version 4.8
-- Version 4.7
+- [Version 4.9](https://wp-helphub.com/wordpress-version/version-4-9/)
+- [Version 4.8](https://wp-helphub.com/wordpress-version/version-4-8/)
 - All
 ## Default Themes
-- Twenty Seventeen
-- Twenty Sixteen
+- [Twenty Seventeen](https://wp-helphub.com/getting-started/twenty-seventeen/)
+- [Twenty Sixteen](https://wp-helphub.com/getting-started/twenty-sixteen/)
 - [Twenty Fifteen](https://wp-helphub.com/uncategorized/twenty-fifteen/)
 
 # Installing WordPress
 ## Before Installing
 - [Before Installing](https://wp-helphub.com/getting-started/before-you-install/)
 - [Choose WordPress Hosting](https://wp-helphub.com/getting-started/hosting-wordpress/)
-  - Standard cPanel Hosting
-  - VPS Hosting
-  - Managed WordPress Hosting
-- WordPress.com vs WordPress self-installed.
+- [WordPress.org and WordPress.com](https://wp-helphub.com/getting-started/wordpress-org-and-wordpress-com/)
 ## Installing WordPress
 - [Installing WordPress](https://wp-helphub.com/installation/how-to-install-wordpress/)
-  - in local computer
-  - in cPanel Hosting
-  - in VPS/Dedicated Server via terminal (w/o control panel)
+- [Creating Database for WordPress](https://wp-helphub.com/uncategorized/creating-database-for-wordpress/)
+- [Automated Installation](https://wp-helphub.com/installation/automated-installation/)
+- [Installing WordPress at popular Hosting Companies](https://wp-helphub.com/installation/installing-wordpress-at-popular-hosting-companies/]
+- [Local Installation](https://wp-helphub.com/installation/installing-wordpress-on-your-own-computer/
 ## Installing Multiple WordPress
 - [Overview](https://wp-helphub.com/getting-started/installing-multiple-blogs/)
 - [Before Create a Multisite Network](https://wp-helphub.com/advanced-topics/before-you-create-a-network/)
