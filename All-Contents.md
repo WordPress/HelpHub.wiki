@@ -33,8 +33,8 @@
 - [Installing WordPress](https://wp-helphub.com/installation/how-to-install-wordpress/)
 - [Creating Database for WordPress](https://wp-helphub.com/uncategorized/creating-database-for-wordpress/)
 - [Automated Installation](https://wp-helphub.com/installation/automated-installation/)
-- [Installing WordPress at popular Hosting Companies](https://wp-helphub.com/installation/installing-wordpress-at-popular-hosting-companies/]
-- [Local Installation](https://wp-helphub.com/installation/installing-wordpress-on-your-own-computer/
+- [Installing WordPress at popular Hosting Companies](https://wp-helphub.com/installation/installing-wordpress-at-popular-hosting-companies/)
+- [Local Installation](https://wp-helphub.com/installation/installing-wordpress-on-your-own-computer/)
 ## Installing Multiple WordPress
 - [Overview](https://wp-helphub.com/getting-started/installing-multiple-blogs/)
 - [Before Create a Multisite Network](https://wp-helphub.com/advanced-topics/before-you-create-a-network/)
