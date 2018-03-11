@@ -12,7 +12,9 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 
 1. Edit `config.yaml` and uncomment the `#extensions` section by removing the `#`
 
-1. Edit `config.yaml` and add the `Chassis/phpini` extenstion in the extensions section.
+1. Edit `config.yaml` and add the `- Chassis/bbPress` & `- Chassis/phpini` under the extensions section.
+
+1. Edit `config.yaml` and uncomment the `#plugins` section by removing the `#` and adding `- wordpress-importer`
 
 1. git clone https://github.com/Kenshino/HelpHub.git wp-content
 
@@ -34,11 +36,11 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 
 1. Login via `http://helphub.local/wp/wp-login.php` using `admin` and `password` :boom:
 
-1. Install and activate the bbPress plugin.
-
-1. Activate the WordPress.org Support theme.
+1. Activate the bbPress plugin.
 
 1. Activate the Support HelpHub plugin.
+
+1. Activate the WordPress.org Support theme.
 
 1. Under `Settings -> Permalinks` in the dashboard, change to the "Post Name" option and save changes.
 
