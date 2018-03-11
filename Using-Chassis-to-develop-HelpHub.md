@@ -6,8 +6,6 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 
 1. cd chassis-helphub
 
-1. git clone https://github.com/Kenshino/HelpHub.git wp-content
-
 1. Edit `config.yml` and update `hosts:` from `vagrant.local` to `helphub.local`
 
 1. Edit `config.yaml` and update `content:` from `content` to `wp-content`
@@ -15,6 +13,10 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 1. Edit `config.yaml` and uncomment the `#extensions` section by removing the `#`
 
 1. Edit `config.yaml` and add the `Chassis/phpini` extenstion in the extensions section.
+
+1. git clone https://github.com/Kenshino/HelpHub.git wp-content
+
+1. cd wp-content
 
 1. Run `npm install`
 
