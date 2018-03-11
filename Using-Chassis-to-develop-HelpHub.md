@@ -6,15 +6,7 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 
 1. cd chassis-helphub
 
-1. Edit `config.yml` and update `hosts:` from `vagrant.local` to `helphub.local`
-
-1. Edit `config.yaml` and update `content:` from `content` to `wp-content`
-
-1. Edit `config.yaml` and uncomment the `#extensions` section by removing the `#`
-
-1. Edit `config.yaml` and add the `- Chassis/bbPress` & `- Chassis/phpini` under the extensions section.
-
-1. Edit `config.yaml` and uncomment the `#plugins` section by removing the `#` and adding `- wordpress-importer` under the plugins section.
+1. Copy this [config.local.yaml](https://gist.github.com/carl-alberto/5fc898ae35ed2912d0e12676f6fd4f95) configuration file in the chassis-helphub folder. 
 
 1. git clone https://github.com/Kenshino/HelpHub.git wp-content
 
