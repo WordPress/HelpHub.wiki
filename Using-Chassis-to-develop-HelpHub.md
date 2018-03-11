@@ -6,8 +6,6 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 
 1. cd chassis-helphub
 
-1. Copy this [config.local.yaml](https://gist.github.com/carl-alberto/5fc898ae35ed2912d0e12676f6fd4f95) configuration file in the chassis-helphub folder. 
-
 1. git clone https://github.com/Kenshino/HelpHub.git wp-content
 
 1. cd wp-content
@@ -17,6 +15,8 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 1. Run `grunt`
 
 1. Run `vagrant up`
+
+1. Copy this [config.local.yaml](https://gist.github.com/carl-alberto/5fc898ae35ed2912d0e12676f6fd4f95) configuration file in the chassis-helphub folder. 
 
 1. Edit the `extensions/phpini/modules/phpini/templates/custom.ini.erb` file and add `allow_url_include = On` on a line of its own.
 
