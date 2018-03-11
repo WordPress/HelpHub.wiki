@@ -14,7 +14,7 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 
 1. Edit `config.yaml` and add the `- Chassis/bbPress` & `- Chassis/phpini` under the extensions section.
 
-1. Edit `config.yaml` and uncomment the `#plugins` section by removing the `#` and adding `- wordpress-importer`
+1. Edit `config.yaml` and uncomment the `#plugins` section by removing the `#` and adding `- wordpress-importer` under the plugins section.
 
 1. git clone https://github.com/Kenshino/HelpHub.git wp-content
 
