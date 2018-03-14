@@ -24,8 +24,6 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 
 1. Visit `http://helphub.local/phpinfo.php` to confirm `allow_url_fopen` and `allow_url_include` are both `On`
 
-1. Open `http://helphub.local`
-
 1. Login via `http://helphub.local/wp/wp-login.php` using `admin` and `password` :boom:
 
 1. Activate the bbPress plugin.
@@ -35,6 +33,8 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 1. Activate the WordPress.org Support theme.
 
 1. Under `Settings -> Permalinks` in the dashboard, change to the "Post Name" option and save changes.
+
+1. Open `http://helphub.local`.At this point you will have something like this: https://cloudup.com/iiHKmB0XGvF
 
 1. Follow the [import database instructions](https://github.com/Kenshino/HelpHub/blob/master/CONTRIBUTING.md#import-database) to import the data
 
