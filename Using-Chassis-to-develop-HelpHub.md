@@ -14,6 +14,8 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 
 1. Run `grunt`
 
+1. Run `cd ..`
+
 1. Run `vagrant up`
 
 1. Copy this [config.local.yaml](https://gist.github.com/carl-alberto/5fc898ae35ed2912d0e12676f6fd4f95) configuration file in the chassis-helphub folder. 
