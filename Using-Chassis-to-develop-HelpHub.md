@@ -20,7 +20,7 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 
 1. Copy this [config.local.yaml](https://gist.github.com/carl-alberto/5fc898ae35ed2912d0e12676f6fd4f95) configuration file in the chassis-helphub folder. 
 
-1. Edit the `extensions/phpini/modules/phpini/templates/custom.ini.erb` file and add `allow_url_include = On` on a line of its own.
+1. Create a new `extensions/phpini/modules/phpini/templates/custom.ini.erb` file and add `allow_url_include = On` on a line of its own.
 
 1. Run `vagrant up --provision`
 
