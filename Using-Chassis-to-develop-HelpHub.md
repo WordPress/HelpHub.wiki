@@ -2,13 +2,13 @@ Install using Chassis http://docs.chassis.io/en/latest/quickstart/
 
 - http://docs.chassis.io/en/latest/quickstart/
 
-1. git clone --recursive https://github.com/Chassis/Chassis chassis-helphub
+1. `git clone --recursive https://github.com/Chassis/Chassis chassis-helphub`
 
-1. cd chassis-helphub
+1. `cd chassis-helphub`
 
-1. git clone https://github.com/Kenshino/HelpHub.git wp-content
+1. `git clone https://github.com/Kenshino/HelpHub.git wp-content`
 
-1. cd wp-content
+1. `cd wp-content`
 
 1. Run `npm install`
 
